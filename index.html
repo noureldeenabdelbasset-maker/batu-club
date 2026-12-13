@@ -1,0 +1,167 @@
+<!DOCTYPE html>  <!-- نوع المستند: HTML5 -->
+<html lang="ar" dir="rtl">  <!-- لغة الصفحة عربي واتجاهها من اليمين لليسار -->
+<head>  <!-- الهيد: معلومات الصفحة (مش بتظهر للزائر) -->
+  <meta charset="UTF-8">  <!-- ترميز الحروف عشان العربي يظهر صح -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">  <!-- عشان الصفحة تناسب الموبايل -->
+  <title>الرئيسية | النادي الجامعي</title>  <!-- عنوان التبويب في المتصفح -->
+  <link rel="icon" href="images/logo.jpeg">  <!-- أيقونة التبويب -->
+  <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>  <!-- البودي: كل اللي بيظهر في الصفحة -->
+<header class="header">  <!-- الهيدر: الشريط العلوي (بيظهر في كل الصفحات) -->
+  <div class="container navbar">  <!-- شريط التنقل: فيه اللوجو والقائمة -->
+    <a class="logo" href="index.html">  <!-- اللوجو (رابط للصفحة الرئيسية) -->
+      <img class="logo-img" src="images/logo.jpeg" alt="شعار الجامعة">  <!-- صورة شعار الجامعة -->
+      <span class="logo-text">النادي الجامعي</span>  <!-- اسم النادي -->
+    </a>
+    <button class="menu-button" id="menuButton">☰</button>  <!-- زر القائمة (بيظهر في الموبايل بس) -->
+    <ul class="menu" id="menu">  <!-- قائمة الروابط -->
+      <li class="menu-item"><a class="menu-link active" href="index.html">الرئيسية</a></li>   <!-- عنصر في القائمة (الرابط الأخضر = الصفحة الحالية) -->
+      <li class="menu-item"><a class="menu-link" href="about.html">عن النادي</a></li>
+      <li class="menu-item"><a class="menu-link" href="faculties.html">الكليات</a></li>
+      <li class="menu-item"><a class="menu-link" href="activities.html">الأنشطة</a></li>
+      <li class="menu-item"><a class="menu-link" href="events.html">الفعاليات</a></li>
+      <li class="menu-item"><a class="menu-link" href="library.html">المكتبة</a></li>
+      <li class="menu-item"><a class="menu-link" href="competitions.html">المسابقات</a></li>
+      <li class="menu-item"><a class="menu-link" href="join.html">انضم إلينا</a></li>
+    </ul>
+  </div>
+</header>
+<section class="hero">  <!-- الواجهة الرئيسية للموقع -->
+  <div class="container hero-box">  <!-- حاوية الواجهة: نص + صورة جنب بعض -->
+    <div class="hero-text">  <!-- جزء النص -->
+      <span class="badge">جامعة برج العرب التكنولوجية</span>  <!-- شارة صغيرة فوق العنوان -->
+      <h1 class="hero-title">اقرأ. شارك. ابتكر.</h1>  <!-- العنوان الكبير -->
+      <p class="hero-desc">النادي الجامعي هو بيتك الثاني داخل الحرم: مكتبة ومسابقات قراءة وورش وفعاليات من كل البرامج الدراسية.</p>  <!-- وصف النادي -->
+      <a class="button" href="join.html">انضم إلينا الآن</a>  <!-- زر الانضمام -->
+      <a class="button button-outline" href="library.html">تصفح المكتبة</a>  <!-- زر المكتبة (شكل فاضي من جوه) -->
+    </div>
+    <img class="hero-image" src="images/logo.jpeg" alt="شعار الجامعة">  <!-- شعار الجامعة الكبير -->
+  </div>
+</section>
+<section class="section section-white">  <!-- سيكشن (قسم من الصفحة) -->
+  <div class="container">  <!-- حاوية بتحصر المحتوى في النص -->
+    <div class="stats">  <!-- شبكة الأرقام -->
+      <div class="stat-box">  <!-- صندوق رقم -->
+        <span class="stat-number">2</span>  <!-- الرقم -->
+        <span class="stat-label">كليتان</span>  <!-- وصف الرقم -->
+      </div>
+      <div class="stat-box">
+        <span class="stat-number">10</span>
+        <span class="stat-label">برامج دراسية</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-number">12</span>
+        <span class="stat-label">كتاب في المكتبة</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-number">6</span>
+        <span class="stat-label">فعاليات قادمة</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">  <!-- سيكشن (قسم من الصفحة) -->
+  <div class="container">  <!-- حاوية بتحصر المحتوى في النص -->
+    <h2 class="section-title">من نحن</h2>  <!-- عنوان القسم -->
+    <p class="text">النادي الجامعي هو النشاط الطلابي الرسمي لطلاب جامعة برج العرب التكنولوجية. نربط بين الدراسة التطبيقية وبين الأنشطة التي تبني شخصية الطالب ومهاراته قبل دخول سوق العمل.</p>  <!-- فقرة تعريفية -->
+    <a class="button" href="about.html">اعرف المزيد</a>  <!-- زر لصفحة عن النادي -->
+  </div>
+</section>
+<section class="section section-white">  <!-- سيكشن (قسم من الصفحة) -->
+  <div class="container">  <!-- حاوية بتحصر المحتوى في النص -->
+    <h2 class="section-title">📚 مكتبة الجامعة ومسابقات القراءة</h2>  <!-- عنوان القسم -->
+    <div class="cards">  <!-- شبكة الكروت (بتترتب أوتوماتيك) -->
+
+      <div class="card">  <!-- كارت (بطاقة معلومات) -->
+        <div class="card-icon">🔎</div>  <!-- الأيقونة -->
+        <h3 class="card-title">تصفح واحجز</h3>  <!-- عنوان الكارت -->
+        <p class="card-text">ابحث في كتب المكتبة واحجز ما تريد بضغطة زر.</p>  <!-- نص الكارت -->
+      </div>
+      <div class="card">  <!-- كارت (بطاقة معلومات) -->
+        <div class="card-icon">🏃</div>
+        <h3 class="card-title">سباق القراءة</h3>
+        <p class="card-text">سجّل صفحاتك وتنافس مع زملائك على لوحة الصدارة.</p>
+      </div>
+      <div class="card">  <!-- كارت (بطاقة معلومات) -->
+        <div class="card-icon">❓</div>
+        <h3 class="card-title">مسابقة المعرفة</h3>
+        <p class="card-text">أجب عن الأسئلة واختبر معلوماتك.</p>
+      </div>
+    </div>
+    <a class="button" href="competitions.html">ادخل المسابقات</a>  <!-- زر المسابقات -->
+  </div>
+</section>
+<section class="section">  <!-- سيكشن (قسم من الصفحة) -->
+  <div class="container">  <!-- حاوية بتحصر المحتوى في النص -->
+    <h2 class="section-title">📅 الفعاليات القادمة</h2>  <!-- عنوان القسم -->
+    <div class="cards">  <!-- شبكة الكروت (بتترتب أوتوماتيك) -->
+
+      <div class="card">  <!-- كارت فعالية -->
+        <span class="tag">تقني</span>  <!-- نوع الفعالية -->
+        <h3 class="card-title">ورشة مقدمة في HTML و CSS</h3>  <!-- اسم الفعالية -->
+        <p class="meta">📅 20 ديسمبر 2026 - 📍 معمل الحاسب</p>  <!-- التاريخ والمكان -->
+        <p class="card-text">ورشة عملية للمبتدئين لبناء أول صفحة ويب.</p>  <!-- وصف الفعالية -->
+      </div>
+      <div class="card">  <!-- كارت فعالية -->
+        <span class="tag">ثقافي</span>
+        <h3 class="card-title">مسابقة القراءة الشهرية</h3>
+        <p class="meta">📅 28 ديسمبر 2026 - 📍 مكتبة الجامعة</p>
+        <p class="card-text">اقرأ كتاب الشهر وشارك في مسابقة الأسئلة واربح جوائز.</p>
+      </div>
+      <div class="card">  <!-- كارت فعالية -->
+        <span class="tag">رياضي</span>
+        <h3 class="card-title">دوري كرة القدم بين البرامج</h3>
+        <p class="meta">📅 5 يناير 2027 - 📍 ملاعب الجامعة</p>
+        <p class="card-text">منافسة ودية بين فرق البرامج الدراسية المختلفة.</p>
+      </div>
+    </div>
+    <a class="button" href="events.html">كل الفعاليات</a>  <!-- زر كل الفعاليات -->
+  </div>
+</section>
+<section class="section section-white">  <!-- سيكشن (قسم من الصفحة) -->
+  <div class="container">  <!-- حاوية بتحصر المحتوى في النص -->
+    <h2 class="section-title">📰 آخر الأخبار</h2>  <!-- عنوان القسم -->
+    <div class="cards">  <!-- شبكة الكروت (بتترتب أوتوماتيك) -->
+
+      <div class="card">  <!-- كارت خبر -->
+        <p class="meta">📰 8 ديسمبر 2026</p>  <!-- تاريخ الخبر -->
+        <h3 class="card-title">افتتاح باب التسجيل في مسابقة القراءة الشهرية</h3>  <!-- عنوان الخبر -->
+        <p class="card-text">يدعوكم النادي للمشاركة في سباق القراءة وتسجيل عدد الصفحات التي تقرؤونها.</p>  <!-- نص الخبر -->
+      </div>
+      <div class="card">  <!-- كارت خبر -->
+        <p class="meta">📰 1 ديسمبر 2026</p>
+        <h3 class="card-title">إطلاق مكتبة النادي الجامعي</h3>
+        <p class="card-text">أصبح بإمكانك تصفح الكتب وحجزها من خلال صفحة المكتبة.</p>
+      </div>
+      <div class="card">  <!-- كارت خبر -->
+        <p class="meta">📰 20 نوفمبر 2026</p>
+        <h3 class="card-title">ورشة عمل: كيف تبدأ في البرمجة؟</h3>
+        <p class="card-text">نظّمت اللجنة العلمية ورشة تعريفية لطلاب تكنولوجيا المعلومات.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">  <!-- الفوتر: الشريط السفلي (بيظهر في كل الصفحات) -->
+  <div class="container footer-box">  <!-- حاوية الفوتر: 3 أعمدة -->
+    <div class="footer-column">  <!-- العمود الأول: عن النادي -->
+      <h4 class="footer-title">النادي الجامعي</h4>  <!-- عنوان العمود -->
+      <p class="footer-text">نادي طلابي بجامعة برج العرب التكنولوجية.</p>  <!-- وصف قصير -->
+    </div>
+    <div class="footer-column">  <!-- العمود الثاني: روابط سريعة -->
+      <h4 class="footer-title">روابط سريعة</h4>  <!-- عنوان العمود -->
+      <a class="footer-link" href="news.html">الأخبار</a>  <!-- رابط الأخبار -->
+      <a class="footer-link" href="gallery.html">معرض الصور</a>  <!-- رابط المعرض -->
+      <a class="footer-link" href="members.html">مجلس النادي</a>  <!-- رابط المجلس -->
+      <a class="footer-link" href="contact.html">تواصل معنا</a>  <!-- رابط التواصل -->
+    </div>
+    <div class="footer-column">  <!-- العمود الثالث: بيانات الجامعة -->
+      <h4 class="footer-title">الجامعة</h4>  <!-- عنوان العمود -->
+      <p class="footer-text">📍 مدينة برج العرب الجديدة - الإسكندرية</p>  <!-- العنوان -->
+      <a class="footer-link" href="https://batechu.com" target="_blank">🌐 batechu.com</a>  <!-- موقع الجامعة (بيفتح في تبويب جديد) -->
+    </div>
+  </div>
+  <p class="copyright">© 2026 النادي الجامعي - جامعة برج العرب التكنولوجية | مشروع طلابي لمقرر تطوير الويب</p>  <!-- حقوق النشر -->
+</footer>  <script src="js/script.js"></script>  <!-- ربط ملف الجافاسكربت (لازم يكون آخر حاجة) -->
+</body>
+</html>

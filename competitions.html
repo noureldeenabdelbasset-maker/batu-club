@@ -1,0 +1,116 @@
+<!DOCTYPE html>  <!-- نوع المستند: HTML5 -->
+<html lang="ar" dir="rtl">  <!-- لغة الصفحة عربي واتجاهها من اليمين لليسار -->
+<head>  <!-- الهيد: معلومات الصفحة (مش بتظهر للزائر) -->
+  <meta charset="UTF-8">  <!-- ترميز الحروف عشان العربي يظهر صح -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">  <!-- عشان الصفحة تناسب الموبايل -->
+  <title>المسابقات | النادي الجامعي</title>  <!-- عنوان التبويب في المتصفح -->
+  <link rel="icon" href="images/logo.jpeg">  <!-- أيقونة التبويب -->
+  <link rel="stylesheet" href="css/style.css">  <!-- ربط ملف التنسيق CSS -->
+</head>
+<body>  <!-- البودي: كل اللي بيظهر في الصفحة -->
+<header class="header">  <!-- الهيدر: الشريط العلوي (بيظهر في كل الصفحات) -->
+  <div class="container navbar">  <!-- شريط التنقل: فيه اللوجو والقائمة -->
+    <a class="logo" href="index.html">  <!-- اللوجو (رابط للصفحة الرئيسية) -->
+      <img class="logo-img" src="images/logo.jpeg" alt="شعار الجامعة">  <!-- صورة شعار الجامعة -->
+      <span class="logo-text">النادي الجامعي</span>  <!-- اسم النادي -->
+    </a>
+    <button class="menu-button" id="menuButton">☰</button>  <!-- زر القائمة (بيظهر في الموبايل بس) -->
+    <ul class="menu" id="menu">  <!-- قائمة الروابط -->
+      <li class="menu-item"><a class="menu-link" href="index.html">الرئيسية</a></li>   <!-- عنصر في القائمة (الرابط الأخضر = الصفحة الحالية) -->
+      <li class="menu-item"><a class="menu-link" href="about.html">عن النادي</a></li>
+      <li class="menu-item"><a class="menu-link" href="faculties.html">الكليات</a></li>
+      <li class="menu-item"><a class="menu-link" href="activities.html">الأنشطة</a></li>
+      <li class="menu-item"><a class="menu-link" href="events.html">الفعاليات</a></li>
+      <li class="menu-item"><a class="menu-link" href="library.html">المكتبة</a></li>
+      <li class="menu-item"><a class="menu-link active" href="competitions.html">المسابقات</a></li>
+      <li class="menu-item"><a class="menu-link" href="join.html">انضم إلينا</a></li>
+    </ul>
+  </div>
+</header>
+<section class="page-hero">  <!-- عنوان الصفحة (الشريط الملون) -->
+  <div class="container">  <!-- حاوية بتحصر المحتوى في النص -->
+    <h1 class="page-title">🏆 مسابقات القراءة والمعرفة</h1>  <!-- العنوان الرئيسي للصفحة -->
+    <p class="page-subtitle">اقرأ، تعلّم، وتنافس مع زملائك</p>  <!-- سطر شرح تحت العنوان -->
+  </div>
+</section>
+<section class="section">  <!-- سيكشن (قسم من الصفحة) -->
+  <div class="container">  <!-- حاوية بتحصر المحتوى في النص -->
+    <h2 class="section-title">🏃 سباق القراءة الشهري</h2>  <!-- عنوان القسم -->
+    <p class="text">سجّل عدد الصفحات التي قرأتها، وشاهد تقدم النادي كله نحو الهدف الشهري (5000 صفحة).</p>  <!-- شرح المسابقة -->
+    <div class="progress">  <!-- شريط التقدم (الخلفية) -->
+      <div class="progress-bar" id="progressBar"></div>  <!-- الجزء الملون (الجافاسكربت بيغير عرضه) -->
+    </div>
+    <p class="meta" id="progressText"></p>  <!-- نص التقدم -->
+    <div class="two-columns">  <!-- عمودين: النموذج + الجدول -->
+      <form class="form-box" id="raceForm">  <!-- نموذج تسجيل الصفحات -->
+        <label class="form-label">اسمك
+          <input class="form-input" id="raceName" required>  <!-- خانة الاسم -->
+        </label>
+        <label class="form-label">عدد الصفحات
+          <input class="form-input" id="racePages" type="number" min="1" max="1000" required>  <!-- خانة عدد الصفحات -->
+        </label>
+        <button class="button">سجّل صفحاتي</button>  <!-- زر التسجيل -->
+      </form>
+      <table class="table">  <!-- جدول المتصدرين -->
+        <tr>  <!-- صف العناوين -->
+          <th>الترتيب</th>  <!-- عمود الترتيب -->
+          <th>الاسم</th>  <!-- عمود الاسم -->
+          <th>الصفحات</th>  <!-- عمود الصفحات -->
+        </tr>
+        <tbody id="raceBody"></tbody>  <!-- جسم الجدول (الجافاسكربت بيملاه) -->
+      </table>
+    </div>
+  </div>
+</section>
+<section class="section section-white">  <!-- سيكشن (قسم من الصفحة) -->
+  <div class="container">  <!-- حاوية بتحصر المحتوى في النص -->
+    <h2 class="section-title">❓ مسابقة المعرفة</h2>  <!-- عنوان القسم -->
+    <div class="form-box" id="quizBox"></div>  <!-- صندوق الأسئلة (الجافاسكربت بيملاه) -->
+  </div>
+</section>
+<section class="section">  <!-- سيكشن (قسم من الصفحة) -->
+  <div class="container">  <!-- حاوية بتحصر المحتوى في النص -->
+    <h2 class="section-title">🎁 جوائز المسابقة</h2>  <!-- عنوان القسم -->
+    <div class="cards">  <!-- شبكة الكروت (بتترتب أوتوماتيك) -->
+
+      <div class="card">  <!-- كارت (بطاقة معلومات) -->
+        <div class="card-icon">🥇</div>  <!-- الأيقونة -->
+        <h3 class="card-title">المركز الأول</h3>  <!-- عنوان الكارت -->
+        <p class="card-text">شهادة تقدير + كتاب هدية</p>  <!-- نص الكارت -->
+      </div>
+      <div class="card">  <!-- كارت (بطاقة معلومات) -->
+        <div class="card-icon">🥈</div>
+        <h3 class="card-title">المركز الثاني</h3>
+        <p class="card-text">شهادة تقدير</p>
+      </div>
+      <div class="card">  <!-- كارت (بطاقة معلومات) -->
+        <div class="card-icon">🥉</div>
+        <h3 class="card-title">المركز الثالث</h3>
+        <p class="card-text">شهادة مشاركة</p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">  <!-- الفوتر: الشريط السفلي (بيظهر في كل الصفحات) -->
+  <div class="container footer-box">  <!-- حاوية الفوتر: 3 أعمدة -->
+    <div class="footer-column">  <!-- العمود الأول: عن النادي -->
+      <h4 class="footer-title">النادي الجامعي</h4>  <!-- عنوان العمود -->
+      <p class="footer-text">نادي طلابي بجامعة برج العرب التكنولوجية.</p>  <!-- وصف قصير -->
+    </div>
+    <div class="footer-column">  <!-- العمود الثاني: روابط سريعة -->
+      <h4 class="footer-title">روابط سريعة</h4>  <!-- عنوان العمود -->
+      <a class="footer-link" href="news.html">الأخبار</a>  <!-- رابط الأخبار -->
+      <a class="footer-link" href="gallery.html">معرض الصور</a>  <!-- رابط المعرض -->
+      <a class="footer-link" href="members.html">مجلس النادي</a>  <!-- رابط المجلس -->
+      <a class="footer-link" href="contact.html">تواصل معنا</a>  <!-- رابط التواصل -->
+    </div>
+    <div class="footer-column">  <!-- العمود الثالث: بيانات الجامعة -->
+      <h4 class="footer-title">الجامعة</h4>  <!-- عنوان العمود -->
+      <p class="footer-text">📍 مدينة برج العرب الجديدة - الإسكندرية</p>  <!-- العنوان -->
+      <a class="footer-link" href="https://batechu.com" target="_blank">🌐 batechu.com</a>  <!-- موقع الجامعة (بيفتح في تبويب جديد) -->
+    </div>
+  </div>
+  <p class="copyright">© 2026 النادي الجامعي - جامعة برج العرب التكنولوجية | مشروع طلابي لمقرر تطوير الويب</p>  <!-- حقوق النشر -->
+</footer>  <script src="js/script.js"></script>  <!-- ربط ملف الجافاسكربت (لازم يكون آخر حاجة) -->
+</body>
+</html>

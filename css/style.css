@@ -1,0 +1,519 @@
+/* =====================================================
+   ألوان الموقع (مأخوذة من لوجو الجامعة):
+   الأسود          #000000  -> الهيدر والفوتر (نفس خلفية اللوجو)
+   التركواز        #4fb3b3  -> اللون الرئيسي
+   الأخضر الفاتح   #9bc53d  -> لون التمييز
+   الرمادي الفاتح  #f4f7f7  -> خلفية الصفحة
+   ===================================================== */
+
+/* ---------- 1) كل العناصر: مرجن وبادنج وخط ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* ---------- 2) الصفحة كلها ---------- */
+body {
+  background-color: #f4f7f7;
+  color: #333333;
+  direction: rtl;
+  line-height: 1.7;
+}
+
+/* الروابط */
+a {
+  color: #333333;
+  text-decoration: none;
+}
+
+/* الصور */
+img {
+  max-width: 100%;
+}
+
+/* العنصر المخفي (الجافاسكربت بيستخدمه في فلتر الكتب) */
+.hidden {
+  display: none;
+}
+
+/* ---------- 3) الحاوية: بتحصر المحتوى في النص ---------- */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ---------- 4) الهيدر ---------- */
+.header {
+  background-color: #000000;
+  border-bottom: 4px solid #9bc53d;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 50px;
+  height: 50px;
+}
+
+.logo-text {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* زر القائمة: مخفي في الكمبيوتر */
+.menu-button {
+  display: none;
+  background-color: transparent;
+  color: #ffffff;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+}
+
+.menu-link {
+  display: block;
+  color: #ffffff;
+  padding: 8px 12px;
+}
+
+.menu-link:hover {
+  color: #9bc53d;
+}
+
+/* الصفحة الحالية */
+.menu-link.active {
+  color: #9bc53d;
+}
+
+/* ---------- 5) الواجهة الرئيسية (الصفحة الرئيسية فقط) ---------- */
+.hero {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 50px 0;
+}
+
+.hero-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #9bc53d;
+  color: #000000;
+  padding: 3px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.hero-title {
+  font-size: 44px;
+  margin: 15px 0;
+}
+
+.hero-desc {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.hero-image {
+  width: 280px;
+  height: 280px;
+}
+
+/* ---------- 6) عنوان الصفحات الداخلية ---------- */
+.page-hero {
+  background-color: #4fb3b3;
+  color: #000000;
+  padding: 35px 0;
+  text-align: center;
+}
+
+.page-title {
+  font-size: 32px;
+}
+
+.page-subtitle {
+  font-size: 18px;
+}
+
+/* ---------- 7) الأقسام ---------- */
+.section {
+  padding: 40px 0;
+}
+
+/* قسم بخلفية بيضاء (عشان الأقسام تتبدل ألوانها) */
+.section-white {
+  background-color: #ffffff;
+}
+
+.section-title {
+  font-size: 26px;
+  margin-bottom: 20px;
+  padding-right: 10px;
+  border-right: 5px solid #9bc53d;
+}
+
+.text {
+  margin-bottom: 15px;
+}
+
+.list {
+  padding-right: 25px;
+  margin-bottom: 15px;
+}
+
+.link {
+  color: #2e8a8a;
+  font-weight: bold;
+}
+
+/* ---------- 8) الأزرار ---------- */
+.button {
+  display: inline-block;
+  background-color: #4fb3b3;
+  color: #000000;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.button:hover {
+  background-color: #9bc53d;
+}
+
+/* زر بحدود فقط (في الواجهة الرئيسية) */
+.button-outline {
+  background-color: transparent;
+  color: #9bc53d;
+  border: 2px solid #9bc53d;
+}
+
+/* زر بعد ما الزائر يضغط عليه (تسجيل / حجز) */
+.button.done {
+  background-color: #9bc53d;
+}
+
+/* ---------- 9) صناديق الأرقام ---------- */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.stat-box {
+  background-color: #f4f7f7;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 4px solid #4fb3b3;
+}
+
+.stat-number {
+  display: block;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.stat-label {
+  display: block;
+}
+
+/* ---------- 10) الكروت ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+
+.card-icon {
+  font-size: 36px;
+}
+
+.card-title {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.card-text {
+  margin-bottom: 8px;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #9bc53d;
+  padding: 2px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.meta {
+  color: #777777;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+/* ---------- 11) المكتبة ---------- */
+.featured {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-right: 5px solid #9bc53d;
+  margin-bottom: 20px;
+}
+
+.book-cover {
+  font-size: 48px;
+  text-align: center;
+}
+
+.search-box {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+/* ---------- 12) عمودين جنب بعض ---------- */
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-top: 15px;
+}
+
+/* ---------- 13) النماذج (الفورم) ---------- */
+.form-box {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.form-input {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.success-box {
+  text-align: center;
+}
+
+.member-code {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2e8a8a;
+}
+
+/* ---------- 14) المسابقات ---------- */
+.progress {
+  background-color: #dddddd;
+  height: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background-color: #9bc53d;
+  height: 100%;
+  width: 0%;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.table th {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 8px;
+  border: 1px solid #dddddd;
+}
+
+.table td {
+  padding: 8px;
+  border: 1px solid #dddddd;
+  text-align: center;
+}
+
+.quiz-option {
+  display: block;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1px solid #4fb3b3;
+  border-radius: 5px;
+  font-size: 16px;
+  text-align: right;
+  cursor: pointer;
+}
+
+/* إجابة صح */
+.quiz-option.correct {
+  background-color: #9bc53d;
+}
+
+/* إجابة غلط */
+.quiz-option.wrong {
+  background-color: #e57373;
+}
+
+/* ---------- 15) معرض الصور ---------- */
+.gallery-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #dddddd;
+  height: 180px;
+  border-radius: 8px;
+}
+
+.gallery-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* ---------- 16) الفوتر ---------- */
+.footer {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 30px 0 15px 0;
+}
+
+.footer-box {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.footer-title {
+  color: #9bc53d;
+  margin-bottom: 10px;
+}
+
+.footer-text {
+  color: #cccccc;
+}
+
+.footer-link {
+  display: block;
+  color: #ffffff;
+}
+
+.footer-link:hover {
+  color: #9bc53d;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #444444;
+  color: #cccccc;
+}
+
+/* ---------- 17) الموبايل (الشاشات الصغيرة) ---------- */
+@media (max-width: 768px) {
+  /* نظهر زر القائمة */
+  .menu-button {
+    display: block;
+  }
+
+  /* نخفي القائمة لحد ما الزائر يضغط الزر */
+  .menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  /* القائمة بعد الضغط على الزر */
+  .menu.open {
+    display: flex;
+  }
+
+  /* الواجهة: النص فوق والصورة تحت */
+  .hero-box {
+    flex-direction: column;
+  }
+
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .hero-image {
+    width: 200px;
+    height: 200px;
+  }
+
+  /* كل الأعمدة تبقى عمود واحد */
+  .two-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .search-box {
+    grid-template-columns: 1fr;
+  }
+
+  .featured {
+    flex-direction: column;
+  }
+}

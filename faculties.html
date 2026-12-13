@@ -1,0 +1,88 @@
+<!DOCTYPE html>  <!-- نوع المستند: HTML5 -->
+<html lang="ar" dir="rtl">  <!-- لغة الصفحة عربي واتجاهها من اليمين لليسار -->
+<head>  <!-- الهيد: معلومات الصفحة (مش بتظهر للزائر) -->
+  <meta charset="UTF-8">  <!-- ترميز الحروف عشان العربي يظهر صح -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">  <!-- عشان الصفحة تناسب الموبايل -->
+  <title>الكليات والبرامج | النادي الجامعي</title>  <!-- عنوان التبويب في المتصفح -->
+  <link rel="icon" href="images/logo.jpeg">  <!-- أيقونة التبويب -->
+  <link rel="stylesheet" href="css/style.css">  <!-- ربط ملف التنسيق CSS -->
+</head>
+<body>  <!-- البودي: كل اللي بيظهر في الصفحة -->
+<header class="header">  <!-- الهيدر: الشريط العلوي (بيظهر في كل الصفحات) -->
+  <div class="container navbar">  <!-- شريط التنقل: فيه اللوجو والقائمة -->
+    <a class="logo" href="index.html">  <!-- اللوجو (رابط للصفحة الرئيسية) -->
+      <img class="logo-img" src="images/logo.jpeg" alt="شعار الجامعة">  <!-- صورة شعار الجامعة -->
+      <span class="logo-text">النادي الجامعي</span>  <!-- اسم النادي -->
+    </a>
+    <button class="menu-button" id="menuButton">☰</button>  <!-- زر القائمة (بيظهر في الموبايل بس) -->
+    <ul class="menu" id="menu">  <!-- قائمة الروابط -->
+      <li class="menu-item"><a class="menu-link" href="index.html">الرئيسية</a></li>   <!-- عنصر في القائمة (الرابط الأخضر = الصفحة الحالية) -->
+      <li class="menu-item"><a class="menu-link" href="about.html">عن النادي</a></li>
+      <li class="menu-item"><a class="menu-link active" href="faculties.html">الكليات</a></li>
+      <li class="menu-item"><a class="menu-link" href="activities.html">الأنشطة</a></li>
+      <li class="menu-item"><a class="menu-link" href="events.html">الفعاليات</a></li>
+      <li class="menu-item"><a class="menu-link" href="library.html">المكتبة</a></li>
+      <li class="menu-item"><a class="menu-link" href="competitions.html">المسابقات</a></li>
+      <li class="menu-item"><a class="menu-link" href="join.html">انضم إلينا</a></li>
+    </ul>
+  </div>
+</header>
+<section class="page-hero">  <!-- عنوان الصفحة (الشريط الملون) -->
+  <div class="container">  <!-- حاوية بتحصر المحتوى في النص -->
+    <h1 class="page-title">كليات وبرامج الجامعة</h1>  <!-- العنوان الرئيسي للصفحة -->
+    <p class="page-subtitle">أعضاء النادي من كل البرامج الدراسية</p>  <!-- سطر شرح تحت العنوان -->
+  </div>
+</section>
+<section class="section">  <!-- سيكشن (قسم من الصفحة) -->
+  <div class="container">  <!-- حاوية بتحصر المحتوى في النص -->
+    <div class="cards">  <!-- شبكة الكروت (بتترتب أوتوماتيك) -->
+
+      <div class="card">  <!-- كارت كلية -->
+        <div class="card-icon">🏭</div>  <!-- أيقونة الكلية -->
+        <h3 class="card-title">كلية التكنولوجيا الصناعية والطاقة</h3>  <!-- اسم الكلية -->
+        <ul class="list">  <!-- قائمة البرامج -->
+          <li>تكنولوجيا السكك الحديدية</li>
+          <li>تكنولوجيا المعلومات 💻</li>
+          <li>تكنولوجيا تشغيل وصيانة النسيج</li>
+          <li>تكنولوجيا الصناعات الغذائية</li>
+          <li>تكنولوجيا الجرارات والمعدات الزراعية</li>
+        </ul>
+      </div>
+      <div class="card">  <!-- كارت كلية -->
+        <div class="card-icon">🩺</div>
+        <h3 class="card-title">كلية تكنولوجيا العلوم الصحية التطبيقية</h3>
+        <ul class="list">
+          <li>تكنولوجيا معمل الأسنان</li>
+          <li>تكنولوجيا الإنتاج الدوائي</li>
+          <li>تكنولوجيا المعلومات الصحية</li>
+          <li>تكنولوجيا الرعاية الصحية</li>
+          <li>العلوم الصحية - العلوم الأساسية</li>
+        </ul>
+      </div>
+    </div>
+    <p class="text">للمزيد من التفاصيل زر الموقع الرسمي: <a class="link" href="https://batechu.com" target="_blank">batechu.com</a></p>  <!-- رابط موقع الجامعة -->
+  </div>
+</section>
+<footer class="footer">  <!-- الفوتر: الشريط السفلي (بيظهر في كل الصفحات) -->
+  <div class="container footer-box">  <!-- حاوية الفوتر: 3 أعمدة -->
+    <div class="footer-column">  <!-- العمود الأول: عن النادي -->
+      <h4 class="footer-title">النادي الجامعي</h4>  <!-- عنوان العمود -->
+      <p class="footer-text">نادي طلابي بجامعة برج العرب التكنولوجية.</p>  <!-- وصف قصير -->
+    </div>
+    <div class="footer-column">  <!-- العمود الثاني: روابط سريعة -->
+      <h4 class="footer-title">روابط سريعة</h4>  <!-- عنوان العمود -->
+      <a class="footer-link" href="news.html">الأخبار</a>  <!-- رابط الأخبار -->
+      <a class="footer-link" href="gallery.html">معرض الصور</a>  <!-- رابط المعرض -->
+      <a class="footer-link" href="members.html">مجلس النادي</a>  <!-- رابط المجلس -->
+      <a class="footer-link" href="contact.html">تواصل معنا</a>  <!-- رابط التواصل -->
+    </div>
+    <div class="footer-column">  <!-- العمود الثالث: بيانات الجامعة -->
+      <h4 class="footer-title">الجامعة</h4>  <!-- عنوان العمود -->
+      <p class="footer-text">📍 مدينة برج العرب الجديدة - الإسكندرية</p>  <!-- العنوان -->
+      <a class="footer-link" href="https://batechu.com" target="_blank">🌐 batechu.com</a>  <!-- موقع الجامعة (بيفتح في تبويب جديد) -->
+    </div>
+  </div>
+  <p class="copyright">© 2026 النادي الجامعي - جامعة برج العرب التكنولوجية | مشروع طلابي لمقرر تطوير الويب</p>  <!-- حقوق النشر -->
+</footer>  <script src="js/script.js"></script>  <!-- ربط ملف الجافاسكربت (لازم يكون آخر حاجة) -->
+</body>
+</html>

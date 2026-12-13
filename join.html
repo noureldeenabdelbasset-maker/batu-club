@@ -1,0 +1,110 @@
+<!DOCTYPE html>  <!-- نوع المستند: HTML5 -->
+<html lang="ar" dir="rtl">  <!-- لغة الصفحة عربي واتجاهها من اليمين لليسار -->
+<head>  <!-- الهيد: معلومات الصفحة (مش بتظهر للزائر) -->
+  <meta charset="UTF-8">  <!-- ترميز الحروف عشان العربي يظهر صح -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">  <!-- عشان الصفحة تناسب الموبايل -->
+  <title>انضم إلينا | النادي الجامعي</title>  <!-- عنوان التبويب في المتصفح -->
+  <link rel="icon" href="images/logo.jpeg">  <!-- أيقونة التبويب -->
+  <link rel="stylesheet" href="css/style.css">  <!-- ربط ملف التنسيق CSS -->
+</head>
+<body>  <!-- البودي: كل اللي بيظهر في الصفحة -->
+<header class="header">  <!-- الهيدر: الشريط العلوي (بيظهر في كل الصفحات) -->
+  <div class="container navbar">  <!-- شريط التنقل: فيه اللوجو والقائمة -->
+    <a class="logo" href="index.html">  <!-- اللوجو (رابط للصفحة الرئيسية) -->
+      <img class="logo-img" src="images/logo.jpeg" alt="شعار الجامعة">  <!-- صورة شعار الجامعة -->
+      <span class="logo-text">النادي الجامعي</span>  <!-- اسم النادي -->
+    </a>
+    <button class="menu-button" id="menuButton">☰</button>  <!-- زر القائمة (بيظهر في الموبايل بس) -->
+    <ul class="menu" id="menu">  <!-- قائمة الروابط -->
+      <li class="menu-item"><a class="menu-link" href="index.html">الرئيسية</a></li>   <!-- عنصر في القائمة (الرابط الأخضر = الصفحة الحالية) -->
+      <li class="menu-item"><a class="menu-link" href="about.html">عن النادي</a></li>
+      <li class="menu-item"><a class="menu-link" href="faculties.html">الكليات</a></li>
+      <li class="menu-item"><a class="menu-link" href="activities.html">الأنشطة</a></li>
+      <li class="menu-item"><a class="menu-link" href="events.html">الفعاليات</a></li>
+      <li class="menu-item"><a class="menu-link" href="library.html">المكتبة</a></li>
+      <li class="menu-item"><a class="menu-link" href="competitions.html">المسابقات</a></li>
+      <li class="menu-item"><a class="menu-link active" href="join.html">انضم إلينا</a></li>
+    </ul>
+  </div>
+</header>
+<section class="page-hero">  <!-- عنوان الصفحة (الشريط الملون) -->
+  <div class="container">  <!-- حاوية بتحصر المحتوى في النص -->
+    <h1 class="page-title">انضم إلى النادي</h1>  <!-- العنوان الرئيسي للصفحة -->
+    <p class="page-subtitle">املأ النموذج وسيصلك رقم العضوية</p>  <!-- سطر شرح تحت العنوان -->
+  </div>
+</section>
+<section class="section">  <!-- سيكشن (قسم من الصفحة) -->
+  <div class="container">  <!-- حاوية بتحصر المحتوى في النص -->
+    <form class="form-box" id="joinForm">  <!-- نموذج الانضمام -->
+      <label class="form-label">الاسم الكامل
+        <input class="form-input" id="fullName" required minlength="6">  <!-- خانة الاسم (6 حروف على الأقل) -->
+      </label>
+      <div class="form-row">  <!-- صف فيه خانتين جنب بعض -->
+        <label class="form-label">الرقم الجامعي
+          <input class="form-input" id="studentId" required pattern="[0-9]{6,14}" title="أرقام فقط (6 إلى 14 رقم)">  <!-- الرقم الجامعي (أرقام فقط) -->
+        </label>
+        <label class="form-label">رقم الموبايل
+          <input class="form-input" id="phone" required pattern="01[0125][0-9]{8}" title="مثال: 01012345678">  <!-- رقم موبايل مصري -->
+        </label>
+      </div>
+      <label class="form-label">الكلية والبرنامج
+        <select class="form-input" id="program" required>  <!-- قائمة البرامج مقسمة حسب الكلية -->
+          <optgroup label="كلية التكنولوجيا الصناعية والطاقة">  <!-- مجموعة الكلية الأولى -->
+            <option>تكنولوجيا السكك الحديدية</option>
+            <option>تكنولوجيا المعلومات</option>
+            <option>تكنولوجيا تشغيل وصيانة النسيج</option>
+            <option>تكنولوجيا الصناعات الغذائية</option>
+            <option>تكنولوجيا الجرارات والمعدات الزراعية</option>
+          </optgroup>
+          <optgroup label="كلية تكنولوجيا العلوم الصحية التطبيقية">  <!-- مجموعة الكلية الثانية -->
+            <option>تكنولوجيا معمل الأسنان</option>
+            <option>تكنولوجيا الإنتاج الدوائي</option>
+            <option>تكنولوجيا المعلومات الصحية</option>
+            <option>تكنولوجيا الرعاية الصحية</option>
+            <option>العلوم الصحية - العلوم الأساسية</option>
+          </optgroup>
+        </select>
+      </label>
+      <label class="form-label">اللجنة التي تفضلها
+        <select class="form-input" id="committee">  <!-- قائمة اللجان -->
+          <option>اللجنة الثقافية والمكتبة</option>
+          <option>اللجنة العلمية والتقنية</option>
+          <option>اللجنة الرياضية</option>
+          <option>اللجنة الفنية</option>
+          <option>لجنة خدمة المجتمع</option>
+          <option>لجنة الإعلام</option>
+        </select>
+      </label>
+      <button class="button">إرسال طلب الانضمام</button>  <!-- زر الإرسال -->
+    </form>
+    <div class="form-box success-box" id="joinDone" hidden>  <!-- رسالة النجاح (مخفية لحد ما يتبعت الطلب) -->
+      <h3 class="card-title">🎉 تم استلام طلبك!</h3>  <!-- عنوان الرسالة -->
+      <p class="card-text">رقم العضوية الخاص بك:</p>  <!-- شرح -->
+      <p class="member-code" id="memberCode"></p>  <!-- رقم العضوية (الجافاسكربت بيكتبه) -->
+      <a class="button" href="index.html">العودة للرئيسية</a>  <!-- زر الرجوع -->
+    </div>
+  </div>
+</section>
+<footer class="footer">  <!-- الفوتر: الشريط السفلي (بيظهر في كل الصفحات) -->
+  <div class="container footer-box">  <!-- حاوية الفوتر: 3 أعمدة -->
+    <div class="footer-column">  <!-- العمود الأول: عن النادي -->
+      <h4 class="footer-title">النادي الجامعي</h4>  <!-- عنوان العمود -->
+      <p class="footer-text">نادي طلابي بجامعة برج العرب التكنولوجية.</p>  <!-- وصف قصير -->
+    </div>
+    <div class="footer-column">  <!-- العمود الثاني: روابط سريعة -->
+      <h4 class="footer-title">روابط سريعة</h4>  <!-- عنوان العمود -->
+      <a class="footer-link" href="news.html">الأخبار</a>  <!-- رابط الأخبار -->
+      <a class="footer-link" href="gallery.html">معرض الصور</a>  <!-- رابط المعرض -->
+      <a class="footer-link" href="members.html">مجلس النادي</a>  <!-- رابط المجلس -->
+      <a class="footer-link" href="contact.html">تواصل معنا</a>  <!-- رابط التواصل -->
+    </div>
+    <div class="footer-column">  <!-- العمود الثالث: بيانات الجامعة -->
+      <h4 class="footer-title">الجامعة</h4>  <!-- عنوان العمود -->
+      <p class="footer-text">📍 مدينة برج العرب الجديدة - الإسكندرية</p>  <!-- العنوان -->
+      <a class="footer-link" href="https://batechu.com" target="_blank">🌐 batechu.com</a>  <!-- موقع الجامعة (بيفتح في تبويب جديد) -->
+    </div>
+  </div>
+  <p class="copyright">© 2026 النادي الجامعي - جامعة برج العرب التكنولوجية | مشروع طلابي لمقرر تطوير الويب</p>  <!-- حقوق النشر -->
+</footer>  <script src="js/script.js"></script>  <!-- ربط ملف الجافاسكربت (لازم يكون آخر حاجة) -->
+</body>
+</html>
